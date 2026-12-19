@@ -1,2 +1,7 @@
-"""Entrée Streamlit Community Cloud."""
-from metasphere.app import *  # noqa: F401,F403
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+
+from metasphere.app import *
