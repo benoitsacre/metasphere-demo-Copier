@@ -1,0 +1,200 @@
+{
+  "schema_version": "0.1",
+  "id": "prj_09935678a33f",
+  "name": "MetaSphere — démonstration",
+  "created_at": "2026-11-04T00:38:16.057324+00:00",
+  "updated_at": "2026-11-04T00:38:16.059087+00:00",
+  "models": [
+    {
+      "id": "mdl_425ad3d92d33",
+      "name": "Noyau universel",
+      "level": "M3",
+      "conforms_to_model_id": null,
+      "description": "",
+      "elements": [
+        {
+          "id": "el_70a8b6d2de1d",
+          "name": "Type",
+          "kind": "node",
+          "type_id": null,
+          "model_id": "mdl_425ad3d92d33",
+          "level": "M3",
+          "properties": {
+            "core": true
+          },
+          "provisional": false,
+          "description": "Primitive réflexive de typage"
+        },
+        {
+          "id": "el_071dac49cedb",
+          "name": "Node",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_425ad3d92d33",
+          "level": "M3",
+          "properties": {
+            "core": true
+          },
+          "provisional": false,
+          "description": "Universal graph element"
+        },
+        {
+          "id": "el_68d0fc4e9f33",
+          "name": "Relation",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_425ad3d92d33",
+          "level": "M3",
+          "properties": {
+            "core": true
+          },
+          "provisional": false,
+          "description": "Semantic connection between elements"
+        },
+        {
+          "id": "el_2a348e01ce25",
+          "name": "Property",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_425ad3d92d33",
+          "level": "M3",
+          "properties": {
+            "core": true
+          },
+          "provisional": false,
+          "description": "Named value associated with an element"
+        },
+        {
+          "id": "el_12f2ffa79633",
+          "name": "Constraint",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_425ad3d92d33",
+          "level": "M3",
+          "properties": {
+            "core": true
+          },
+          "provisional": false,
+          "description": "Rule used to validate a model"
+        },
+        {
+          "id": "el_ca8e6900a4ea",
+          "name": "Model",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_425ad3d92d33",
+          "level": "M3",
+          "properties": {
+            "core": true
+          },
+          "provisional": false,
+          "description": "Container of model elements"
+        },
+        {
+          "id": "el_d88d8b14c340",
+          "name": "View",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_425ad3d92d33",
+          "level": "M3",
+          "properties": {
+            "core": true
+          },
+          "provisional": false,
+          "description": "Projection of a model for a particular purpose"
+        },
+        {
+          "id": "el_7e871f876ae0",
+          "name": "Transformation",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_425ad3d92d33",
+          "level": "M3",
+          "properties": {
+            "core": true
+          },
+          "provisional": false,
+          "description": "Rule that maps one model representation to another"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "mdl_439943e88734",
+      "name": "Modèle de domaine — organisation",
+      "level": "M2",
+      "conforms_to_model_id": "mdl_425ad3d92d33",
+      "description": "",
+      "elements": [
+        {
+          "id": "el_e3d59cf99718",
+          "name": "Organisation",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_439943e88734",
+          "level": "M2",
+          "properties": {},
+          "provisional": false,
+          "description": "Une organisation dotée d'une identité et d'une structure."
+        },
+        {
+          "id": "el_5b14f1fb192f",
+          "name": "Personne",
+          "kind": "node",
+          "type_id": "el_70a8b6d2de1d",
+          "model_id": "mdl_439943e88734",
+          "level": "M2",
+          "properties": {},
+          "provisional": false,
+          "description": "Un acteur individuel."
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "mdl_5543935f7616",
+      "name": "Exemple concret",
+      "level": "M1",
+      "conforms_to_model_id": "mdl_439943e88734",
+      "description": "",
+      "elements": [
+        {
+          "id": "el_8fc872aa67a4",
+          "name": "OpenAI (exemple)",
+          "kind": "node",
+          "type_id": "el_e3d59cf99718",
+          "model_id": "mdl_5543935f7616",
+          "level": "M1",
+          "properties": {
+            "secteur": "IA"
+          },
+          "provisional": false,
+          "description": ""
+        },
+        {
+          "id": "el_025bbe66ae48",
+          "name": "Exemple de personne",
+          "kind": "node",
+          "type_id": "el_5b14f1fb192f",
+          "model_id": "mdl_5543935f7616",
+          "level": "M1",
+          "properties": {},
+          "provisional": false,
+          "description": ""
+        }
+      ],
+      "relations": [
+        {
+          "id": "rel_f3a2d79c0922",
+          "name": "est associé à",
+          "source_id": "el_025bbe66ae48",
+          "target_id": "el_8fc872aa67a4",
+          "relation_type": "relatedTo",
+          "type_id": null,
+          "model_id": "mdl_5543935f7616",
+          "properties": {}
+        }
+      ]
+    }
+  ]
+}
